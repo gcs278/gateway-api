@@ -34,7 +34,9 @@ import (
 // routing traffic. It serves as a Gateway-native way to define where and how a
 // Gateway should connect to a backend.
 //
-// Support: Extended
+// Support: Core for the EndpointSelector type.
+//
+// Support: Extended for the ExternalHostname type.
 type XBackendApplyConfiguration struct {
 	v1.TypeMetaApplyConfiguration    `json:""`
 	*v1.ObjectMetaApplyConfiguration `json:"metadata,omitempty"`

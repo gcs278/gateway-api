@@ -25,6 +25,19 @@ This is especially useful for:
 - Setting backend connection protocol expectations.
 - Defining backend TLS settings directly on the backend destination.
 
+{{% alert color="info" title="Union Feature" %}}
+
+`Backend` is a [union feature](/guides/implementers-guide/#union-feature-conformance).
+An implementation that reports support for a Backend feature MUST support
+referencing the resource from the route and filter surfaces for which it reports
+the corresponding feature. Support levels depend on `spec.type`:
+`EndpointSelector` is Core on route `backendRefs`, while `ExternalHostname` is
+Extended. Referencing a Backend from the `requestMirror` filter is Extended.
+
+See [Backend is a Union Feature](/geps/gep-4894/#backend-is-a-union-feature) for the full surface list.
+
+{{% /alert %}}
+
 ## Internal (in-cluster) destinations
 
 `Backend` uses `spec.endpointSelector` for defining internal destinations. To

@@ -33,7 +33,9 @@ import (
 // routing traffic. It serves as a Gateway-native way to define where and how a
 // Gateway should connect to a backend.
 //
-// Support: Extended
+// Support: Core for the EndpointSelector type.
+//
+// Support: Extended for the ExternalHostname type.
 type XBackend struct {
 	metav1.TypeMeta `json:",inline"`
 	// +optional

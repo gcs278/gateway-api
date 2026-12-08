@@ -161,6 +161,12 @@ type HTTPRouteRuleApplyConfiguration struct {
 	//
 	// Support: Extended for Kubernetes ServiceImport
 	//
+	// <gateway:experimental:description>
+	// Support: Core for XBackend with type EndpointSelector.
+	//
+	// Support: Extended for XBackend with type ExternalHostname.
+	// </gateway:experimental:description>
+	//
 	// Support: Implementation-specific for any other resource
 	//
 	// Support for weight: Core

@@ -374,6 +374,12 @@ spec:
 
                         Support: Extended for Kubernetes ServiceImport
 
+
+                        Support: Core for XBackend with type EndpointSelector.
+
+                        Support: Extended for XBackend with type ExternalHostname.
+
+
                         Support: Implementation-specific for any other resource
 
                         Support for weight: Extended
@@ -1170,6 +1176,12 @@ spec:
                         Support: Core for Kubernetes Service
 
                         Support: Extended for Kubernetes ServiceImport
+
+
+                        Support: Core for XBackend with type EndpointSelector.
+
+                        Support: Extended for XBackend with type ExternalHostname.
+
 
                         Support: Implementation-specific for any other resource
 
@@ -1978,6 +1990,12 @@ spec:
                         Support: Core for Kubernetes Service
 
                         Support: Extended for Kubernetes ServiceImport
+
+
+                        Support: Core for XBackend with type EndpointSelector.
+
+                        Support: Extended for XBackend with type ExternalHostname.
+
 
                         Support: Implementation-specific for any other resource
 
