@@ -45,13 +45,12 @@ sessionPersistence:
 
   # Header-specific configuration. Only valid when type: Header.
   # Support: Extended.
-  # Uncomment this block for header-based persistence.
-  # header:
-  #   # Required when type: Header.
-  #   # Type: HeaderName (RFC token), 1-256 characters.
-  #   # Pattern: ^[A-Za-z0-9!#$%&'*+\-.^_`|~]+$
-  #   # Support: Core within the Extended Header feature.
-  #   name: x-session-id
+  header:
+    # Required when type: Header.
+    # Type: HeaderName (RFC token), 1-256 characters.
+    # Pattern: ^[A-Za-z0-9!#$%&'*+\-.^_`|~]+$
+    # Support: Core within the Extended Header feature.
+    name: x-session-id
 ```
 
 ## Potential Problem 1: Envoy LifetimeType Coupling
